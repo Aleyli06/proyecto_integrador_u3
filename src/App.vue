@@ -44,7 +44,7 @@
     <v-app-bar app>
       <v-app-bar-nav-icon @click="drawer = !drawer"></v-app-bar-nav-icon>
 
-      <v-toolbar-title>Application</v-toolbar-title>
+      <v-toolbar-title>Aleyli Vazquez Aragon 22680317</v-toolbar-title>
     </v-app-bar>
 
     <v-main>
